@@ -34,5 +34,12 @@ Working/Output:
 Red LED starts blinking first. After few seconds RED LED turns off and yellow LED blinks. Then after yellow LED turns off and green LED will start blinking. This process continues.
 
 Team Members: Keesari Shravyala, Karishma Yallanki, Rajashekar Reddy Vemula, Sarath Krishna
-Github Links: 
 
+Github Links: 
+1. https://github.com/Shravyala/IOT-Robotic-Programming
+2. https://github.com/vemula1802/IOT-Robotic-Programming
+3. https://github.com/sm3mb/IOT-ICP-1
+4. https://github.com/karishma78/Iot-robotic-programming
+
+Video Link:
+https://youtu.be/-hFunvpWWqg
