@@ -8,7 +8,10 @@ Components/ Hardware Required:
 5.	Arduino UNO Board
 6.	Connector (to connect from Arduino board to PC)
 7.	PC installed with Arduino Software 
+
 Circuit Diagram:
+
+https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-1/Documentation/Circuit%20Diagram.jpeg
  
 Circuit Connection Process Steps: 
 Below are the steps involved for circuit connection
