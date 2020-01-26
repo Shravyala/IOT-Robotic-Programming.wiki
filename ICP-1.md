@@ -11,7 +11,7 @@ Components/ Hardware Required:
 
 Circuit Diagram:
 
-https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-1/Documentation/Circuit%20Diagram.jpeg
+![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-1/Documentation/Circuit%20Diagram.jpeg)
  
 Circuit Connection Process Steps: 
 Below are the steps involved for circuit connection
