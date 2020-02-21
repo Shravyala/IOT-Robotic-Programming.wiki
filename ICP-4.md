@@ -20,7 +20,6 @@ In ICP-4, we have developed an android app using MIT App Inventor.
 
  ![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-4/Documentation/Circuit%20Diagram.jpeg)
 
-
 In this part of IOT, we are developing an app interface using the MIT App Inventor software and connecting the Android Mobile and Arduino using the Bluetooth module to control the things. Additionally, a sensor is also connected to push notifications to Android mobile.
 
 Below are the steps involved for circuit connection:
@@ -40,8 +39,7 @@ Also connect one end of LED to 1K ohm resistor and other end to 5V power supply 
 
 ![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-4/Documentation/Light%20Sense.png)
 
- 
-Light sensor also has 4 pins out of which only 3 pins are used.
+ Light sensor also has 4 pins out of which only 3 pins are used.
 
 1.	VCC of sensor is connected to 3v of Arduino board.
 2.	GND is connected to GND pin of Arduino using connecting wires
@@ -61,7 +59,7 @@ Android application interference is created using MIT App Inventor which is a on
 
 ![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-4/Documentation/blocks%203.PNG)
 
-** Working:**
+****** Working:******
 
 Once the code is dumped into Arduino board, switch on the bluetooth module in android phone and connect to the Arduino Bluetooth DSD Tech HC-06. Once the pairing is done, scan the QR code from the mobile device with the MIT App Inventor (online), It indicates that bluetooth is connected. When pressing the ON button in the mobile, LED turns ON. When pressing the OFF button, LED turns OFF. In addition, a light sensor is used to control using the Android mobile. When the light intensity is less than 60, a notification is send to the mobile indicating the low light. Thus using MIT App Inventor, we can control the sensors.
     
@@ -71,14 +69,14 @@ Once the code is dumped into Arduino board, switch on the bluetooth module in an
 
 ![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-4/Documentation/Low%20Light.jpeg)
 
-Team Members:
+**Team Members:**
 
 1.	Keesari Shravyala
 2.	Karishma Yallanki
 3.	Rajashekar Reddy Vemula
 4.	Sarath Krishna
 
-Github Links:
+**Github Links:**
 
 •	Rajashekar Reddy Vemula https://github.com/vemula1802/IOT-Robotic-Programming
 
@@ -89,4 +87,4 @@ Github Links:
 •	Sarath Krishna https://github.com/sm3mb/IOT
 
 
-Video Link: https://youtu.be/N4DcMEHOqAU
+**Video Link:** https://youtu.be/N4DcMEHOqAU
