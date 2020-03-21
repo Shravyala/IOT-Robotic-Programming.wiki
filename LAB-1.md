@@ -7,17 +7,29 @@ Smart home is controlling and monitoring every thing in home automatically with 
 # COMPONENTS REQUIRED:
 
 Bread Board
+
 Arduino
+
 connecting wires
+
 LCD
+
 Bluetooth Module
+
 Temperature sensor
+
 Humidity Sensor
+
 Dust sensor
+
 Barometer sensor
+
 Wifi module
+
 LEDs
+
 Thingspeak Account
+
 Adafruit IO account
 
 # IMPLEMENTATION:
