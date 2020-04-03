@@ -1,9 +1,10 @@
-## IOT AND MACHINE LEARNING APPLICATIONS
+#  IOT AND MACHINE LEARNING APPLICATIONS
 
 # INTRODUCTION:
 In this assignment we are going to do the Object detection with Machine Learning and OpenCV library using Python.
 
 # PACKAGES NEEDED:
+
 * Python
 
 * OpenCV
