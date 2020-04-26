@@ -32,6 +32,10 @@ In the last ICP we have learned how to build a eleego robot and we learned how t
 
 ![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-12/Documentation/Screenshot%20(93).png)
 
+![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-12/Documentation/hitting%20obstacle.jpeg)
+
+![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-12/Documentation/hitting%20obstacle%20and%20moving%20side.jpeg)
+
 ![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-12/Documentation/Line%20sensor_1.png)
 
 ![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-12/Documentation/Line%20sensor_2.png)
