@@ -78,4 +78,5 @@ sarath Krishna- https://github.com/sm3mb/IOT
 
 # Youtube Link: 
 
-https://www.youtube.com/watch?v=O0XnfbgHLqk
+https://youtu.be/t2KX2DmTbTA
+
