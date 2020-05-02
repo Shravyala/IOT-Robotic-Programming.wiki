@@ -21,6 +21,7 @@ In this ICP we are going to connect raspberry pi with the Arduino UNO such that 
 •	Programming is done in Arduino and code is uploaded into the board. 
 
 •	The next step is to install the Raspberry Pi in the PC and run the Arduino in the raspberry Pi interface. The Arduino reads the light sensor values and displays in the serial monitor. Now the output of Arduino is given as input to the Raspberry Pi with interfacing. The interfacing code is compiled in the Pi and raspberry Pi displays the same output of Arduino board serial monitor.
+
  ![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-14/Documentation/Arduino%20Serial%20Monitor%20Output_1.jpeg)
 
 ![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-14/Documentation/Arduino%20Serial%20Monitor%20Output_2.jpeg)
