@@ -1,8 +1,8 @@
-# EELEGO ROBOT CONTROLLING USING MIT APP AND INTERFACING WITH ARDUINO
+# EELEGO ROBOT CONTROLLING USING MIT APP 
 
 # Introduction:
 
-In this ICP we are going to create an MIT app in the Android phone which can control the smart robot using Bluetooth module and also to connect raspberry pi with the Arduino UNO such that it reads the analog sensor data from Arduino and displays the output in Raspberry Pi. 
+In this ICP we are going to create an MIT app in the Android phone which can control the smart robot using Bluetooth module  
 
 # Components:
 
@@ -11,10 +11,6 @@ In this ICP we are going to create an MIT app in the Android phone which can con
 •	Raspberry Pi
 
 •	Arduino UNO
-
-•	Light sensor
-
-•	Connector Cables
 
 # Implementation:
 
@@ -50,37 +46,16 @@ In this ICP we are going to create an MIT app in the Android phone which can con
  
 •	This is how the MIT App controls the smart robot
 
-•	Now, next is to interface the Arduino with Raspberry Pi. For this Arduino board is connected to Raspberry Pi and Raspberry Pi is connected to PC. And light sensor is connected to Arduino pins in order the read the values.
-
-•	Programming is done is Arduino and code is uploaded into the board. 
-
-•	The next step is to install the Raspberry Pi in the PC and run the Arduino in the raspberry Pi interface. The Arduino reads the light sensor values and displays in the serial monitor. Now the output of Arduino is given as input to the Raspberry Pi with interfacing. The interfacing code is compiled in the Pi and raspberry Pi displays the same output of Arduino board serial monitor.
- 
- ![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-13/Documentation/Arduino%20Serial%20Monitor%20Output_1.jpeg)
- 
-![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-13/Documentation/Arduino%20Serial%20Monitor%20Output_2.jpeg)
- 
-![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-13/Documentation/Arduino%20Serial%20Monitor%20Output_3.jpeg)
- 
-![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-13/Documentation/Raspberry%20Pi_Output1.jpeg)
-
-![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-13/Documentation/Raspberry%20Pi_Output2.jpeg)
- 
-![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-13/Documentation/Raspberry%20Pi_Output3.jpeg)
-
-![](https://github.com/Shravyala/IOT-Robotic-Programming/blob/master/ICP-13/Documentation/Raspberry%20Pi_Output5.jpeg)
- 
-•	This is how we can interface the Arduino with Raspberry Pi.
-
 # Conclusion:
 
-In this ICP we have learned how to control the Robot car with MIT App and interfacing the Arduino with Raspberry Pi.
+In this ICP we have learned how to control the Robot car with MIT App 
 
 **Limitation:**
 
 Since the robot car Bluetooth module is not connecting, a separate Bluetooth module is used to connect to the smart robot.
 
 # Team members: 
+
 1.	Keesari Shravyala
 
 2.	Rajashekar Reddy Vemula
@@ -101,4 +76,4 @@ sarath Krishna- https://github.com/sm3mb/IOT
 
 # Youtube Link: 
 
-https://youtu.be/DBkxvTXFn6E
+https://youtu.be/6IGzOQMCmC0
